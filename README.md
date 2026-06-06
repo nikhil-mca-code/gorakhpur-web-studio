@@ -95,7 +95,7 @@ Aspiring Software Developer & Technology Enthusiast
 ## 🔗 Connect
 
 🌐 Website: https://gorakhpurwebstudio.in/  
-💼 LinkedIn: https://www.linkedin.com/in/nikhil-singh-a44592384/  
+💼 LinkedIn: https://www.linkedin.com/in/nikhil-mca-in/ 
 🐙 GitHub: https://github.com/nikhil-mca-code
 
  🅾 Instagram: https://www.instagram.com/gorakhpurwebstudio/
